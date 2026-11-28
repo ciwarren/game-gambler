@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "express": "^5.3.0",
+    "openrct2-flexui": "^0.1.0-prerelease.20"
+  }
+}
